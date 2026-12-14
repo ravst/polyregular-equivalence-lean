@@ -1,0 +1,21 @@
+{
+  "version": "1.2.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "url": "https://github.com/VictorTaelin/polyregular-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "98ce848503b3b3ff7bdedc6eb031255165e49cb6",
+      "name": "«polyregular-lean»",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "98ce848503b3b3ff7bdedc6eb031255165e49cb6",
+      "inherited": false,
+      "configFile": "../../../Proof/Upstream.lean"
+    }
+  ],
+  "name": "«polyregular-equivalence»",
+  "lakeDir": ".lake",
+  "fixedToolchain": false
+}

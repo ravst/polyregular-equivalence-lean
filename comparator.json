@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PolyregularEquivalenceDecidable",
+  "solution_module": "PolyregularEquivalenceDecidableSolved",
+  "theorem_names": [
+    "PolyregularChallenge.eq_of_agree_to_horizon"
+  ],
+  "definition_names": [
+    "PolyregularChallenge.horizon"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
